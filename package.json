@@ -1,0 +1,38 @@
+{
+  "name": "gscheduler",
+  "version": "1.0.0",
+  "description": "Job Scheduler + Event Bus (GScheduler)",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js",
+    "worker": "node dist/worker/index.js",
+    "worker:dev": "tsx watch worker/index.ts",
+    "migrate": "tsx migrate.ts",
+    "migrate:down": "tsx migrate.ts down",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fastify/cors": "^9.0.1",
+    "amqplib": "^0.10.3",
+    "cron-parser": "^4.9.0",
+    "fastify": "^4.28.1",
+    "pg": "^8.13.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/amqplib": "^0.10.2",
+    "@types/node": "^22.9.0",
+    "@types/pg": "^8.11.10",
+    "@vitest/coverage-v8": "^2.1.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.2"
+  }
+}
